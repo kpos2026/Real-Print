@@ -1,0 +1,6 @@
+{
+  "name": "Real Print - Developer Hub & Simulator",
+  "description": "Developer console and print interface simulator for the Real Print extension, allowing direct silent printing from Chrome and Firefox bypassing the native print dialog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
